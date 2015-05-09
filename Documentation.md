@@ -22,12 +22,11 @@ GECOM View and Compare requires .NET version 3.5.
 
 The UI of GEDCOM View and Compare V1.0 is quite simple. It consists of a menu bar, two text windows and five buttons for actions you can perform with the input files.
 
-![Gedcom View Compare UI](https://02b1e94d-a-62cb3a1a-s-sites.googlegroups.com/site/gedcomviewcompare/documentation/GVC_MainWindow.png?attachauth=ANoY7cqhZf44vcQOvl2iq25RVAZnVs7Bk29RS5Vx_1-wj0H-NoxT-NIZ9Kh6_d-pThl3mAmBwjWIQt6gqRyy2KLAk6qM0QKoIX_OGVBaYZ1B71vqnHc4gHotx6H7JOa9bGSlAEtg36jj43LaPlTyEu4TkTlrLVZFoUi4B6RBinjJxWUXsqpinnP_dKVsiGA_6gFEn7314UOX0y6D7nsUpJ4xCjeDzvpPr6d0sghJzt5jcwznN4HUkiaKfzrkGnmTRqZMJeq75qIj&attredirects=0)
-
 ### File Menu
 
 The File menu has two entries: Open File(s) and Save File(s) As... As indicated by the "File(s)", the file dialog always comes twice - once for the left file window and once for the right. 
-Text Windows
+
+### Text Windows
 
 The text windows are display only and are intended to show the text in the GEDCOM files. Additionally, those persons missing in the two files, where the program can only determine a match between the two files by comparing only the mere names of the persons, etc. are highlighted by color coding the corresponding passages in the GEDCOM text.
 Data Action Buttons
